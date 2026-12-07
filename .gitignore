@@ -1,10 +1,10 @@
-# Compiled class file
+# Compiled class files
 *.class
 
-# Log file
+# Log files
 *.log
 
-# Package Files #
+# Package files
 *.jar
 *.war
 *.nar
@@ -13,7 +13,39 @@
 *.tar.gz
 *.rar
 
-# intellij idea deafult folder
-.idea
-/.idea
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
 
+# Gradle
+.gradle/
+build/
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IDE - VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
